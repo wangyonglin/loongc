@@ -1,0 +1,1 @@
+## 执行autoscan命令生成configure.scan文件

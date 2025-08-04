@@ -1,0 +1,9 @@
+AUTOMAKE_OPTIONS=foreign
+#软件规范 
+bin_PROGRAMS=loongc 
+#可执行文件名称 
+loongc_SOURCES=loongc.c 
+#可执行需要的源文件 
+loongc_LDADD=$(top_builddir)/external/iniparser/libiniparser.a 
+#可执行文件需要的动态库文件 
+AM_CPPFLAGS=-I$(top_srcdir)/external/iniparser
